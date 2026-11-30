@@ -5,6 +5,7 @@
 | [`schema.sql`](schema.sql) | El esquema: las tres tablas, sus reglas y el disparador. El porqué de cada cosa está en la [0006](../docs/decisiones/0006-el-diseno-de-la-base-de-datos.md) |
 | [`checks.sql`](checks.sql) | Sus pruebas: lo que tiene que entrar, y lo que tiene que saltar y por qué regla |
 | [`check_all.sh`](check_all.sh) | Pasa las pruebas sobre un PostgreSQL de usar y tirar |
+| [`migrations/`](migrations/) | Las migraciones ([0026](../docs/decisiones/0026-las-migraciones.md)). La 0001 da el mismo esquema que `schema.sql`; todavía no es lo que carga la base |
 
 ## Cargar el esquema
 
